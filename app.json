@@ -1,8 +1,7 @@
 {
   "expo": {
-    "name": "VVITCSP",
-    "slug": "vvitcsp",
-    "version": "1.0.0",
+    "name": "PowerTrack",
+    "slug": "powertrack",
     "platforms": ["ios", "android", "web"],
     "web": {
       "bundler": "metro"
