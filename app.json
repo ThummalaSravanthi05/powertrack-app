@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "VVITCSP",
+    "slug": "vvitcsp",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
